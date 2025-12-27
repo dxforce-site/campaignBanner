@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>The Royal Brew キャンペーンバナー</masterLabel>
+    
+    <targets>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            
+            <property 
+                name="overlayOpacity" 
+                type="Integer" 
+                label="オーバーレイ不透明度" 
+                default="50"
+                editor="c/opacitySliderEditor" 
+            />
+
+            <property 
+                name="targetCategory" 
+                type="String" 
+                label="リンク先カテゴリ" 
+                editor="c/productFamilySelector" 
+            />
+
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

@@ -1,0 +1,15 @@
+.banner-container {
+    overflow: hidden;
+}
+
+.banner-image,
+.overlay {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, var(--overlay-alpha, 0.5));
+}

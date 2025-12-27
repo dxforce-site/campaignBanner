@@ -1,0 +1,16 @@
+<template>
+    <div class="slds-p-around_x-small">
+        <lightning-slider
+            label={label}
+            value={value}
+            min="0"
+            max="100"
+            step="10"
+            onchange={handleChange}>
+        </lightning-slider>
+        
+        <div class="slds-text-body_small slds-text-color_weak slds-m-top_xx-small">
+            現在の不透明度: {value}%
+        </div>
+    </div>
+</template>

@@ -1,0 +1,20 @@
+<template>
+    <div class="slds-p-around_x-small">
+        <template if:true={options}>
+            <lightning-combobox
+                name="familySelector"
+                label={label}
+                value={value}
+                placeholder="カテゴリを選択してください"
+                options={options}
+                onchange={handleChange}>
+            </lightning-combobox>
+        </template>
+        
+        <template if:true={error}>
+            <div class="slds-text-color_error slds-m-top_x-small">
+                データの取得に失敗しました。
+            </div>
+        </template>
+    </div>
+</template>
